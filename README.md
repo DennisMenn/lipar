@@ -1,4 +1,4 @@
-<h1 align="center">Streaming Latent Inter-frame Pruning with Attention Recovery (Streaming LIPAR)</h1>
+<h1 align="center">Streaming LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation</h1>
 
 <p align="center">
   <a href="https://sites.google.com/utexas.edu/dennismenn/about">Dennis Menn</a><sup>1</sup> ·
