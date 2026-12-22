@@ -118,7 +118,7 @@ If you find this repository useful, please cite the paper.
 
 ```
 @article{menn2026trainingfreelatentinterframepruning,
-  title={Training-free Latent Inter-Frame Pruning with Attention Recovery},
+  title={LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation},
   author={Dennis Menn and Yuedong Yang and Bokun Wang and Xiwen Wei and Mustafa Munir and Feng Liang and Radu Marculescu and Chenfeng Xu and Diana Marculescu},
   journal={arXiv preprint arXiv:2603.05811},
   year={2026}
