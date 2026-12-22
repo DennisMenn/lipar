@@ -1,4 +1,4 @@
-<h1 align="center">Training-Free Latent Inter-frame Pruning with Attention Recovery (LIPAR)</h1>
+<h1 align="center">LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation</h1>
 
 <p align="center">
   <a href="https://sites.google.com/utexas.edu/dennismenn/about">Dennis Menn</a><sup>1</sup> ·
@@ -133,7 +133,7 @@ If you find this repository useful, please cite the paper.
 
 ```
 @article{{menn2026trainingfreelatentinterframepruning,
-  title={Training-free Latent Inter-Frame Pruning with Attention Recovery},
+  title={LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation},
   author={Dennis Menn and Yuedong Yang and Bokun Wang and Xiwen Wei and Mustafa Munir and Feng Liang and Radu Marculescu and Chenfeng Xu and Diana Marculescu},
   journal={arXiv preprint arXiv:2603.05811},
   year={2026}
