@@ -1,4 +1,4 @@
-<h1 align="center">Streaming LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation</h1>
+<h1 align="center">LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation</h1>
 
 <p align="center">
   <a href="https://sites.google.com/utexas.edu/dennismenn/about">Dennis Menn</a><sup>1</sup> ·
@@ -41,7 +41,7 @@ LIPAR consists of three key components:
 2. **Attention Recovery**: Reduce train-inference mismatch caused by pruning.
 3. **Restoration**: Recover full latent dimensions after denoising for decoding.
 
-> **Note:** **Streaming LIPAR** is a separate work that extends LIPAR for real-time video editing. For the original LIPAR paper, see the `lipar` branch.
+> **Note:** This branch contains **Streaming LIPAR**, the version of LIPAR for real-time use such as video conferencing. For the original LIPAR paper, use the [`lipar` branch](https://github.com/DennisMenn/lipar/tree/lipar).
 
 Empirically, Streaming LIPAR improves average video editing throughput by **~2×** and can achieve up to 20 FPS for FP16 4-step Self-Forcing model.
 
